@@ -1,0 +1,28 @@
+# Environment files
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+*.egg-info/
+
+# Node / Vite
+node_modules/
+dist/
+coverage/
+*.log
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store

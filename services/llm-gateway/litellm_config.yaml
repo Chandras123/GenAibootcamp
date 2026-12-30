@@ -1,0 +1,19 @@
+# LiteLLM Proxy Configuration (Claude + Langfuse + Postgres cost tracking)
+# Never hardcode real API keys in this file — supply them via environment variables (.env).
+
+model_list:
+  - model_name: trinet-narrator-v1
+    litellm_params:
+      model: anthropic/claude-3-5-sonnet-20241022
+      api_key: os.environ/ANTHROPIC_API_KEY
+
+litellm_settings:
+  drop_params: true
+  set_verbose: false
+  success_callback: ["langfuse"]
+  failure_callback: ["langfuse"]
+
+general_settings:
+  master_key: os.environ/LITELLM_MASTER_KEY
+  database_url: os.environ/LITELLM_DB_URL
+  store_model_in_db: true

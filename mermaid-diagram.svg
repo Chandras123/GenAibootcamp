@@ -1,0 +1,260 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1617.0107321428573 2056.2" width="1617.0107321428573" height="2056.2" style="--bg:#18181B;--fg:#F4F4F5;--line:#71717A;--muted:#A1A1AA;--surface:#27272A;--border:#3F3F46;background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<g class="subgraph" data-id="U" data-label="USER JOURNEY — Payroll Analyst">
+  <rect x="812.479636904762" y="40" width="446.0063333333333" height="606.3" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="812.479636904762" y="40" width="446.0063333333333" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="824.479636904762" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">USER JOURNEY — Payroll Analyst</text>
+</g>
+<g class="subgraph" data-id="F" data-label="FRONTSTAGE — services/frontend (React + TS, :5173)">
+  <rect x="151.13973214285724" y="730.3" width="1265.4759999999999" height="161.8" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="151.13973214285724" y="730.3" width="1265.4759999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="163.13973214285724" y="744.3" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">FRONTSTAGE — services/frontend (React + TS, :5173)</text>
+</g>
+<g class="subgraph" data-id="B" data-label="BACKSTAGE — Hidden Platform Services">
+  <rect x="485.5429999999999" y="1032.4" width="746.6899999999998" height="674.8000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="485.5429999999999" y="1032.4" width="746.6899999999998" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="497.5429999999999" y="1046.4" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">BACKSTAGE — Hidden Platform Services</text>
+</g>
+<g class="subgraph" data-id="I" data-label="INTERNAL &amp; SUPPORT SYSTEMS — Read-Only Sources &amp; Infra">
+  <rect x="103.5" y="1835.5" width="1430.423" height="154.7" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="103.5" y="1835.5" width="1430.423" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="115.5" y="1849.5" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">INTERNAL &amp; SUPPORT SYSTEMS — Read-Only Sources &amp; Infra</text>
+</g>
+<polyline class="edge" data-from="U1" data-to="F1" data-style="solid" data-arrow-start="false" data-arrow-end="false" points="950.5365535714286,120.9 950.5365535714286,144.9 252.58173214285722,144.9 252.58173214285722,822.3" fill="none" stroke="var(--_line)" stroke-width="1" />
+<polyline class="edge" data-from="U2" data-to="F2" data-style="solid" data-arrow-start="false" data-arrow-end="false" points="990.6065535714287,205.8 990.6065535714287,229.8 467.39723214285715,229.8 467.39723214285715,822.3" fill="none" stroke="var(--_line)" stroke-width="1" />
+<polyline class="edge" data-from="U3" data-to="F3" data-style="solid" data-arrow-start="false" data-arrow-end="false" points="1008.9883869047619,290.70000000000005 1008.9883869047619,302.70000000000005 901.2899702380952,302.70000000000005 901.2899702380953,688.3 696.2952321428571,688.3 696.295232142857,786.3 1048.189482142857,786.3 1048.189482142857,822.3" fill="none" stroke="var(--_line)" stroke-width="1" />
+<polyline class="edge" data-from="U4" data-to="F3" data-style="solid" data-arrow-start="false" data-arrow-end="false" points="1136.0680535714287,375.6 1136.0680535714287,387.6 1241.4859702380952,387.6 1241.4859702380952,700.3 1202.3919821428572,700.3 1202.3919821428572,786.3 1091.466232142857,786.3 1091.466232142857,822.3" fill="none" stroke="var(--_line)" stroke-width="1" />
+<polyline class="edge" data-from="U5" data-to="F4" data-style="solid" data-arrow-start="false" data-arrow-end="false" points="1016.6274702380953,460.5 1016.6274702380953,484.5 706.2952321428571,484.5 706.2952321428571,822.3" fill="none" stroke="var(--_line)" stroke-width="1" />
+<polyline class="edge" data-from="U6" data-to="F5" data-style="solid" data-arrow-start="false" data-arrow-end="false" points="1061.6992202380952,545.4 1061.6992202380952,569.4 910.3662321428571,569.4 910.3662321428571,822.3" fill="none" stroke="var(--_line)" stroke-width="1" />
+<polyline class="edge" data-from="U7" data-to="F6" data-style="solid" data-arrow-start="false" data-arrow-end="false" points="1085.4533035714285,630.3 1085.4533035714287,712.3 1192.3919821428572,712.3 1192.3919821428572,810.3 1303.317732142857,810.3 1303.317732142857,822.3" fill="none" stroke="var(--_line)" stroke-width="1" />
+<polyline class="edge" data-from="F1" data-to="B1" data-style="solid" data-arrow-start="true" data-arrow-end="true" data-label="HTTPS / REST" points="252.58173214285722,876.0999999999999 252.58173214285722,958.1 366.56789880952374,958.1 366.56789880952374,1002.4 710.6719404761902,1002.4 710.6719404761903,1076.3999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" marker-start="url(#arrowhead-start)" />
+<polyline class="edge" data-from="F2" data-to="B1" data-style="solid" data-arrow-start="true" data-arrow-end="true" data-label="HTTPS / REST" points="467.3972321428572,876.0999999999999 467.3972321428572,946.1 520.1436488095237,946.1 520.1436488095237,990.4 743.6583690476189,990.4 743.658369047619,1076.3999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" marker-start="url(#arrowhead-start)" />
+<polyline class="edge" data-from="F4" data-to="B1" data-style="solid" data-arrow-start="true" data-arrow-end="true" data-label="HTTPS / REST" points="706.2952321428571,876.0999999999999 706.2952321428571,978.4 776.6447976190475,978.4 776.6447976190475,1076.3999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" marker-start="url(#arrowhead-start)" />
+<polyline class="edge" data-from="F5" data-to="B1" data-style="solid" data-arrow-start="true" data-arrow-end="true" data-label="HTTPS / REST" points="910.3662321428571,876.0999999999999 910.3662321428573,1002.4 809.631226190476,1002.4 809.6312261904761,1076.3999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" marker-start="url(#arrowhead-start)" />
+<polyline class="edge" data-from="F6" data-to="B1" data-style="solid" data-arrow-start="true" data-arrow-end="true" data-label="HTTPS / REST" points="1303.317732142857,876.0999999999999 1303.317732142857,946.1 1156.7710535714284,946.1 1156.7710535714284,1014.4 842.6176547619045,1014.4 842.6176547619046,1076.3999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" marker-start="url(#arrowhead-start)" />
+<polyline class="edge" data-from="B1" data-to="F3" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="SSE Push (&lt; 2s)" points="842.6176547619045,1147.1000000000001 842.6176547619045,1159.1000000000001 1215.2329999999997,1159.1000000000001 1215.2329999999997,1805.5 1426.615732142857,1805.5 1426.615732142857,712.3 1229.0303571428572,712.3 1229.0303571428572,798.3000000000001 1134.7429821428573,798.3000000000001 1134.7429821428573,822.3000000000001" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="B3" data-to="I1" data-style="solid" data-arrow-start="true" data-arrow-end="true" data-label="Read-Only" points="649.2287857142856,1504.2 649.2287857142856,1516.2 613.6279999999999,1516.2 613.6279999999999,1749.2 609.7702499999999,1749.2 609.7702499999999,1817.5 592.4069999999999,1817.5 592.4069999999999,1891.5 322.8366666666666,1891.5 322.8366666666666,1903.5" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" marker-start="url(#arrowhead-start)" />
+<polyline class="edge" data-from="B1" data-to="I1" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Triage Queue" points="677.6855119047617,1147.1000000000001 677.6855119047617,1159.1000000000001 501.5429999999999,1159.1000000000001 501.5429999999999,1749.2 280.8108511904762,1749.2 280.8108511904762,1817.5 221.1683333333333,1817.5 221.1683333333333,1903.5" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="B3" data-to="I2" data-style="solid" data-arrow-start="true" data-arrow-end="true" data-label="PII-Masked HTTPS" points="798.8867857142856,1504.2 798.8867857142856,1516.2 931.8029999999998,1516.2 931.8029999999998,1749.2 864.5437499999999,1749.2 864.5437499999999,1817.5 862.4304999999999,1817.5 862.4304999999999,1903.5" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" marker-start="url(#arrowhead-start)" />
+<polyline class="edge" data-from="B1" data-to="I3" data-style="solid" data-arrow-start="true" data-arrow-end="true" points="710.6719404761902,1147.1000000000001 710.6719404761902,1171.1000000000001 514.5429999999999,1171.1000000000001 514.5429999999999,1817.5 519.5692499999999,1817.5 519.5692499999999,1817.5 517.4559999999999,1817.5 517.4559999999999,1903.5" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" marker-start="url(#arrowhead-start)" />
+<polyline class="edge" data-from="B2" data-to="I3" data-style="solid" data-arrow-start="true" data-arrow-end="true" points="614.9991190476189,1317.2 614.9991190476189,1329.2 576.685,1329.2 576.685,1749.2 569.2702499999999,1749.2 569.2702499999999,1817.5 582.4069999999999,1817.5 582.4069999999999,1903.5" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" marker-start="url(#arrowhead-start)" />
+<polyline class="edge" data-from="B3" data-to="I3" data-style="solid" data-arrow-start="true" data-arrow-end="true" points="699.1147857142855,1504.2 699.1147857142855,1528.2 645.0709999999999,1528.2 645.0709999999999,1817.5 654.8584999999999,1817.5 654.8584999999999,1817.5 647.358,1817.5 647.358,1903.5" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" marker-start="url(#arrowhead-start)" />
+<polyline class="edge" data-from="B5" data-to="I4" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1080.5179999999998,1317.2 1080.5179999999998,1749.2 1144.9973333333332,1749.2 1144.9973333333332,1817.5 1164.0186666666666,1817.5 1164.0186666666666,1903.5" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="B1" data-to="I4" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Serve Exact Stored Bytes" points="776.6447976190474,1147.1000000000001 776.6447976190474,1183.1000000000001 944.8029999999998,1183.1000000000001 944.8029999999998,1749.2 1069.4206666666664,1749.2 1069.4206666666664,1817.5 1088.2853333333333,1817.5 1088.2853333333333,1903.5" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="I3" data-to="B1" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="LISTEN/NOTIFY" points="582.4069999999999,1974.2 582.4069999999999,2008.2 84.5,2008.2 84.5,1014.4 677.6855119047617,1014.4 677.6855119047617,1076.3999999999999" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="U7" data-to="I5" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="Manual Entry" points="1158.469636904762,630.3 1158.469636904762,688.3 1517.2037321428572,688.3 1517.2037321428572,1817.5 1392.8374999999999,1817.5 1392.8374999999999,1903.5" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="U1" data-to="U2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="950.5365535714286,120.9 950.5365535714286,144.9 990.6065535714287,144.9 990.6065535714287,168.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="U2" data-to="U3" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="990.6065535714287,205.8 990.6065535714287,229.8 1034.7520535714286,229.8 1034.7520535714286,253.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="U3" data-to="U4" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1060.5157202380954,290.70000000000005 1060.5157202380954,302.70000000000005 1106.969886904762,302.70000000000005 1106.969886904762,338.70000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="U4" data-to="U5" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1077.8717202380953,375.6 1077.8717202380953,387.6 1016.6274702380953,387.6 1016.6274702380953,423.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="U5" data-to="U6" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1016.6274702380953,460.5 1016.6274702380953,484.5 1061.6992202380952,484.5 1061.6992202380952,508.5" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="U6" data-to="U7" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1061.6992202380952,545.4 1061.6992202380952,569.4 1121.9614702380952,569.4 1121.9614702380952,593.4" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="B1" data-to="B2" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="TX: runs + job_queue" points="743.6583690476189,1147.1000000000001 743.6583690476189,1183.1000000000001 656.2002857142855,1183.1000000000001 656.2002857142857,1263.4" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="B2" data-to="B3" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Claim / Resume" points="697.4014523809523,1317.2 697.4014523809523,1329.2 724.0577857142856,1329.2 724.0577857142855,1433.5" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="B3" data-to="B4" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Orchestrator Calls &amp; Persists" points="749.0007857142855,1504.2 749.0007857142855,1516.2 788.9369999999999,1516.2 788.9369999999998,1620.5" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="B1" data-to="B5" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="On REVIEW_COMPLETED" points="809.631226190476,1147.1000000000001 809.631226190476,1171.1000000000001 1080.5179999999998,1171.1000000000001 1080.5179999999998,1263.4" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="edge-label" data-from="F1" data-to="B1" data-label="HTTPS / REST">
+  <rect x="322.06789880952374" y="965.1" width="88.336" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="366.23589880952375" y="980.25" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">HTTPS / REST</text>
+</g>
+<g class="edge-label" data-from="F2" data-to="B1" data-label="HTTPS / REST">
+  <rect x="475.6436488095237" y="953.1" width="88.336" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="519.8116488095237" y="968.25" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">HTTPS / REST</text>
+</g>
+<g class="edge-label" data-from="F4" data-to="B1" data-label="HTTPS / REST">
+  <rect x="661.7952321428571" y="941.1" width="88.336" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="705.9632321428571" y="956.25" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">HTTPS / REST</text>
+</g>
+<g class="edge-label" data-from="F5" data-to="B1" data-label="HTTPS / REST">
+  <rect x="865.8662321428573" y="953.1" width="88.336" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="910.0342321428573" y="968.25" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">HTTPS / REST</text>
+</g>
+<g class="edge-label" data-from="F6" data-to="B1" data-label="HTTPS / REST">
+  <rect x="1112.2710535714286" y="953.1" width="88.336" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1156.4390535714285" y="968.25" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">HTTPS / REST</text>
+</g>
+<g class="edge-label" data-from="B1" data-to="F3" data-label="SSE Push (&lt; 2s)">
+  <rect x="1379.615732142857" y="1756.2000000000003" width="93.08800000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1426.1597321428571" y="1771.3500000000004" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">SSE Push (&lt; 2s)</text>
+</g>
+<g class="edge-label" data-from="B3" data-to="I1" data-label="Read-Only">
+  <rect x="576.2702499999999" y="1756.2000000000003" width="66.952" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="609.7462499999999" y="1771.3500000000004" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Read-Only</text>
+</g>
+<g class="edge-label" data-from="B1" data-to="I1" data-label="Triage Queue">
+  <rect x="239.3108511904762" y="1756.2000000000003" width="82.39600000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="280.5088511904762" y="1771.3500000000004" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Triage Queue</text>
+</g>
+<g class="edge-label" data-from="B3" data-to="I2" data-label="PII-Masked HTTPS">
+  <rect x="810.0437499999999" y="1756.2000000000003" width="108.53199999999998" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="864.3097499999999" y="1771.3500000000004" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">PII-Masked HTTPS</text>
+</g>
+<g class="edge-label" data-from="B1" data-to="I4" data-label="Serve Exact Stored Bytes">
+  <rect x="999.4206666666664" y="1756.2000000000003" width="139.42000000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1069.1306666666665" y="1771.3500000000004" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Serve Exact Stored Bytes</text>
+</g>
+<g class="edge-label" data-from="I3" data-to="B1" data-label="LISTEN/NOTIFY">
+  <rect x="36" y="1756.2" width="96.65199999999999" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="84.326" y="1771.3500000000001" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">LISTEN/NOTIFY</text>
+</g>
+<g class="edge-label" data-from="U7" data-to="I5" data-label="Manual Entry">
+  <rect x="1476.7037321428572" y="1756.2" width="80.61400000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1517.0107321428573" y="1771.3500000000001" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Manual Entry</text>
+</g>
+<g class="edge-label" data-from="B1" data-to="B2" data-label="TX: runs + job_queue">
+  <rect x="596.7002857142855" y="1190.1" width="118.036" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="655.7182857142856" y="1205.25" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">TX: runs + job_queue</text>
+</g>
+<g class="edge-label" data-from="B2" data-to="B3" data-label="Claim / Resume">
+  <rect x="680.0577857142856" y="1360.2" width="87.14800000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="723.6317857142856" y="1375.3500000000001" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Claim / Resume</text>
+</g>
+<g class="edge-label" data-from="B3" data-to="B4" data-label="Orchestrator Calls &amp; Persists">
+  <rect x="711.4369999999999" y="1547.1999999999998" width="154.864" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="788.8689999999999" y="1562.35" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Orchestrator Calls &amp; Persists</text>
+</g>
+<g class="edge-label" data-from="B1" data-to="B5" data-label="On REVIEW_COMPLETED">
+  <rect x="1008.0179999999998" y="1190.1" width="144.17199999999997" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1080.1039999999998" y="1205.25" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">On REVIEW_COMPLETED</text>
+</g>
+<g class="node" data-id="U1" data-label="1. Triage Queue" data-shape="rectangle">
+  <rect x="885.1015535714287" y="84" width="130.87" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="950.5365535714286" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">1. Triage Queue</text>
+</g>
+<g class="node" data-id="U2" data-label="2. Click Process" data-shape="rectangle">
+  <rect x="921.4665535714287" y="168.9" width="138.28" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="990.6065535714287" y="187.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">2. Click Process</text>
+</g>
+<g class="node" data-id="U3" data-label="3. Monitor Live Run" data-shape="rectangle">
+  <rect x="957.4610535714286" y="253.8" width="154.582" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1034.7520535714286" y="272.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">3. Monitor Live Run</text>
+</g>
+<g class="node" data-id="U4" data-label="4. Check Result / Flags" data-shape="rectangle">
+  <rect x="1019.6753869047619" y="338.70000000000005" width="174.589" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1106.969886904762" y="357.15000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">4. Check Result / Flags</text>
+</g>
+<g class="node" data-id="U5" data-label="5. HITL #1: Decide ALL Flags" data-shape="rectangle">
+  <rect x="912.2899702380953" y="423.6" width="208.67499999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1016.6274702380953" y="442.05" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">5. HITL #1: Decide ALL Flags</text>
+</g>
+<g class="node" data-id="U6" data-label="6. HITL #2: Approve" data-shape="rectangle">
+  <rect x="982.5557202380953" y="508.5" width="158.287" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1061.6992202380952" y="526.95" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">6. HITL #2: Approve</text>
+</g>
+<g class="node" data-id="U7" data-label="7. Export &amp; Key into PeopleSoft" data-shape="rectangle">
+  <rect x="1012.4369702380952" y="593.4" width="219.04899999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1121.9614702380952" y="611.85" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">7. Export &amp; Key into PeopleSoft</text>
+</g>
+<g class="node" data-id="F1" data-label="Queue Table / Kanban
+&amp; KPI Cards" data-shape="rectangle">
+  <rect x="167.13973214285724" y="822.3" width="170.88399999999996" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="252.58173214285722" y="849.1999999999999" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="252.58173214285722" dy="-3.9000000000000012">Queue Table / Kanban</tspan><tspan x="252.58173214285722" dy="16.900000000000002">&amp; KPI Cards</tspan></text>
+</g>
+<g class="node" data-id="F2" data-label="Process Button
+(202 QUEUED / 409 Conflict)" data-shape="rectangle">
+  <rect x="366.02373214285717" y="822.3" width="202.74699999999996" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="467.39723214285715" y="849.1999999999999" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="467.39723214285715" dy="-3.9000000000000012">Process Button</tspan><tspan x="467.39723214285715" dy="16.900000000000002">(202 QUEUED / 409 Conflict)</tspan></text>
+</g>
+<g class="node" data-id="F3" data-label="Live SSE Feed
+(Last-Event-ID Replay)" data-shape="rectangle">
+  <rect x="1004.9127321428572" y="822.3" width="173.107" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1091.4662321428573" y="849.1999999999999" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1091.4662321428573" dy="-3.9000000000000012">Live SSE Feed</tspan><tspan x="1091.4662321428573" dy="16.900000000000002">(Last-Event-ID Replay)</tspan></text>
+</g>
+<g class="node" data-id="F4" data-label="Exception Review Drawer
+(Accept / Decline + Correction)" data-shape="rectangle">
+  <rect x="596.7707321428571" y="822.3" width="219.049" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="706.2952321428571" y="849.1999999999999" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="706.2952321428571" dy="-3.9000000000000012">Exception Review Drawer</tspan><tspan x="706.2952321428571" dy="16.900000000000002">(Accept / Decline + Correction)</tspan></text>
+</g>
+<g class="node" data-id="F5" data-label="Approval Panel
+(Single / Bulk)" data-shape="rectangle">
+  <rect x="843.8197321428571" y="822.3" width="133.09300000000002" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="910.3662321428571" y="849.1999999999999" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="910.3662321428571" dy="-3.9000000000000012">Approval Panel</tspan><tspan x="910.3662321428571" dy="16.900000000000002">(Single / Bulk)</tspan></text>
+</g>
+<g class="node" data-id="F6" data-label="Stamped Export Download
+&amp; Audit / Analytics Views" data-shape="rectangle">
+  <rect x="1206.019732142857" y="822.3" width="194.59599999999995" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1303.317732142857" y="849.1999999999999" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1303.317732142857" dy="-3.9000000000000012">Stamped Export Download</tspan><tspan x="1303.317732142857" dy="16.900000000000002">&amp; Audit / Analytics Views</tspan></text>
+</g>
+<g class="node" data-id="B1" data-label="api-gateway (:8000)
+REST + Auth Stub + CORS + SSE
+(LISTEN/NOTIFY Fan-Out)" data-shape="rectangle">
+  <rect x="644.6990833333332" y="1076.4" width="230.90499999999997" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="760.1515833333332" y="1111.75" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="760.1515833333332" dy="-12.350000000000001">api-gateway (:8000)</tspan><tspan x="760.1515833333332" dy="16.900000000000002">REST + Auth Stub + CORS + SSE</tspan><tspan x="760.1515833333332" dy="16.900000000000002">(LISTEN/NOTIFY Fan-Out)</tspan></text>
+</g>
+<g class="node" data-id="B2" data-label="PostgreSQL job_queue
+(SKIP LOCKED + Leases + Retries)" data-shape="rectangle">
+  <rect x="532.5967857142856" y="1263.4" width="247.20699999999997" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="656.2002857142855" y="1290.3000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="656.2002857142855" dy="-3.9000000000000012">PostgreSQL job_queue</tspan><tspan x="656.2002857142855" dy="16.900000000000002">(SKIP LOCKED + Leases + Retries)</tspan></text>
+</g>
+<g class="node" data-id="B3" data-label="agent-service Worker (:8003)
+LangGraph Checkpoints + 5 Agents
+(Extract &amp; Draft Only)" data-shape="rectangle">
+  <rect x="599.3427857142856" y="1433.5" width="249.42999999999995" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="724.0577857142855" y="1468.85" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="724.0577857142855" dy="-12.350000000000001">agent-service Worker (:8003)</tspan><tspan x="724.0577857142855" dy="16.900000000000002">LangGraph Checkpoints + 5 Agents</tspan><tspan x="724.0577857142855" dy="16.900000000000002">(Extract &amp; Draft Only)</tspan></text>
+</g>
+<g class="node" data-id="B4" data-label="Pure Rule Services (Python Decimal)
+Validation, Priority, Compliance,
+Benefits/LOA, Payroll, Output Validator" data-shape="rectangle">
+  <rect x="656.0709999999999" y="1620.5" width="265.7319999999999" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="788.9369999999999" y="1655.85" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="788.9369999999999" dy="-12.350000000000001">Pure Rule Services (Python Decimal)</tspan><tspan x="788.9369999999999" dy="16.900000000000002">Validation, Priority, Compliance,</tspan><tspan x="788.9369999999999" dy="16.900000000000002">Benefits/LOA, Payroll, Output Validator</tspan></text>
+</g>
+<g class="node" data-id="B5" data-label="Package Generator
+(Run ONCE on Approval + SHA-256)" data-shape="rectangle">
+  <rect x="955.8029999999998" y="1263.4" width="249.42999999999998" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1080.5179999999998" y="1290.3000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1080.5179999999998" dy="-3.9000000000000012">Package Generator</tspan><tspan x="1080.5179999999998" dy="16.900000000000002">(Run ONCE on Approval + SHA-256)</tspan></text>
+</g>
+<g class="node" data-id="I1" data-label="mcp-server (:8002) → graphql-service (:8001)
+Adapters: Salesforce, HR Passport, HR Prod,
+Email, Legal, Benefits (Read-Only)" data-shape="rectangle">
+  <rect x="119.5" y="1903.5" width="305.0049999999999" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="272.00249999999994" y="1938.85" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="272.00249999999994" dy="-12.350000000000001">mcp-server (:8002) → graphql-service (:8001)</tspan><tspan x="272.00249999999994" dy="16.900000000000002">Adapters: Salesforce, HR Passport, HR Prod,</tspan><tspan x="272.00249999999994" dy="16.900000000000002">Email, Legal, Benefits (Read-Only)</tspan></text>
+</g>
+<g class="node" data-id="I2" data-label="llm-gateway (:4000, LiteLLM)
+Claude + Langfuse (1 trace / run_id)
++ PII Masking + litellm-db (:5433)" data-shape="rectangle">
+  <rect x="740.309" y="1903.5" width="244.243" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="862.4304999999999" y="1938.85" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="862.4304999999999" dy="-12.350000000000001">llm-gateway (:4000, LiteLLM)</tspan><tspan x="862.4304999999999" dy="16.900000000000002">Claude + Langfuse (1 trace / run_id)</tspan><tspan x="862.4304999999999" dy="16.900000000000002">+ PII Masking + litellm-db (:5433)</tspan></text>
+</g>
+<g class="node" data-id="I3" data-label="PostgreSQL db (:5432)
+runs | flags | decisions | approvals |
+packages | append-only audit_events" data-shape="rectangle">
+  <rect x="452.50499999999994" y="1903.5" width="259.804" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="582.4069999999999" y="1938.85" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="582.4069999999999" dy="-12.350000000000001">PostgreSQL db (:5432)</tspan><tspan x="582.4069999999999" dy="16.900000000000002">runs | flags | decisions | approvals |</tspan><tspan x="582.4069999999999" dy="16.900000000000002">packages | append-only audit_events</tspan></text>
+</g>
+<g class="node" data-id="I4" data-label="Document Storage
+(Input Files + Immutable Exports)" data-shape="rectangle">
+  <rect x="1012.5519999999999" y="1903.5" width="227.19999999999996" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1126.1519999999998" y="1930.4" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1126.1519999999998" dy="-3.9000000000000012">Document Storage</tspan><tspan x="1126.1519999999998" dy="16.900000000000002">(Input Files + Immutable Exports)</tspan></text>
+</g>
+<g class="node" data-id="I5" data-label="Ops Manager / Auditor / AI Engineer
+&amp; Manual PeopleSoft Term Wizard" data-shape="rectangle">
+  <rect x="1267.752" y="1903.5" width="250.17099999999996" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1392.8374999999999" y="1930.4" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1392.8374999999999" dy="-3.9000000000000012">Ops Manager / Auditor / AI Engineer</tspan><tspan x="1392.8374999999999" dy="16.900000000000002">&amp; Manual PeopleSoft Term Wizard</tspan></text>
+</g>
+</svg>
